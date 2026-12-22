@@ -1,0 +1,26 @@
+:root {
+  --background: #101619;
+  --glow: #1b2c2d;
+  --text: #eee9dc;
+  --gold: #e3c18a;
+  --muted: #a3b4b6;
+  --line: #334043;
+  --panel: #182124;
+  --mast: #101619bf;
+  --inset: #11191c;
+  --control: #101719;
+  --border: #405052;
+  --fire: #E79631;
+  --ice: #73E4FF;
+  --lightning: #E6DC4E;
+  --plague: #7862F5;
+  --bleed: #F06F6F;
+  --offensive: #ed9984;
+  --defensive: #93bde6;
+  --utility: #88d0ac;
+  --ascension: #d2c7ac;
+  --on-gold: #151a1b;
+  --hover: white;
+  --font-heading: Georgia, serif;
+  --font-body: system-ui, sans-serif;
+}

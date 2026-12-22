@@ -1,0 +1,2561 @@
+# Experimental 184993
+# Use {id} to reference a shared effect or skill.
+
+effects:
+  fervor:
+    name: Fervor
+    description: "Stamina regeneration +30% for 10 seconds."
+  quick:
+    name: Quick
+    description: "Movement speed +20%."
+  bastion:
+    name: Bastion
+    description: "Damage resistance +20% for 8 seconds."
+  tempo:
+    name: Tempo
+    description: "Your next charged attack has 20% less wind-up time."
+  clarity:
+    name: Clarity
+    description: "The next spell costs 25% less Focus."
+  cloaked:
+    name: Cloaked
+    description: "Reduced visibility until your first hit, which counts as a sneak attack. Starting a rune attack cancels the effect."
+  kinship:
+    name: Kinship
+    description: "At 8 stacks, trigger {fletchy}."
+  razor:
+    name: Razor
+    description: "Each stack adds 1% critical chance (cap 20). After 2 seconds without a gain, one stack expires every 0.6 seconds."
+  counterstrike:
+    name: Counterstrike
+    description: "At 2 stacks, time your attack with an incoming strike to parry and deal 60% base retaliation damage."
+  zealots_flame:
+    name: Zealot's Flame
+    description: "Next attack: Fire Infusion, +20% damage and +75% Burn buildup. Holds up to 3 charges."
+  stormstrike:
+    name: Stormstrike
+    description: "Next hit: Lightning Infusion, +20% damage and +75% Shock buildup. Holds up to 3 charges."
+  winters_bite:
+    name: Winter's Bite
+    description: "Next hit: Ice Infusion, +20% damage and +50% Frost buildup. Holds up to 3 charges."
+  quickstep:
+    name: Quickstep
+    description: "Replaces the next dodge within 10 seconds with a quickstep."
+  sixth_sense:
+    name: Sixth Sense
+    description: "Shows where enemies can see."
+  vulnerability:
+    name: Vulnerability
+    description: "Reduces the target’s damage resistance by 15% for 8 seconds."
+  savagery:
+    name: Savagery
+    description: "Each stack adds 7% Physical and Bleed damage. At 3 stacks, gain 10 Poise Defense. Attack hits refresh the 6-second timer. Cap: 3."
+  rage:
+    name: Rage
+    description: "Per stack, attack hits restore 2% of maximum health as regainable health (4% with two-handed weapons). Hits refresh the 6-second timer. Cap: 3."
+  vampirism:
+    name: Vampirism
+    description: "Adds 10% lifesteal."
+  carapace:
+    name: Carapace
+    description: "At 8 stacks, gain a barrier worth 10% of maximum health and become uninterruptible. Taking a hit releases the stacks in a spike ring for 150% retaliation damage."
+  weak:
+    name: Weak
+    description: "The target deals 15% less damage for 10 seconds."
+  sanctuary:
+    name: Sanctuary
+    description: "Spells consume at least 5 stacks to create a healing zone for 5 seconds. Healing equals 20% of maximum Focus, rising to 50% at 10 stacks, modified by Healing Efficiency. Cap: 10."
+  litany:
+    name: Litany
+    description: "At low health, consume up to 5 stacks for a barrier worth 6% of maximum health per stack."
+  radiant_fire:
+    name: Radiant Fire
+    description: "Enemies within 2.5 units take 50% Fire damage per second as damage over time. Cap: 10 stacks."
+  mend:
+    name: Mend
+    description: "Restores 5% of maximum health every 2 seconds. Cap: 9 stacks."
+  struck_earth:
+    name: Struck Earth
+    description: "Enemies inside take 75% Lightning damage per second as damage over time. Recasting extends the existing area."
+  arc_charge:
+    name: Arc Charge
+    description: "Pick one up to guarantee a critical hit on your next attack. Cap: 5 stacks."
+  living_lightning:
+    name: Living Lightning
+    description: "Each stack adds 5% Lightning damage and deals 45% Lightning damage to nearby enemies every 4 seconds. Cap: 5."
+  savor:
+    name: Savor
+    description: "At 10 stacks, eat food to activate +15% critical chance and critical damage per 5 stacks. Each stack lasts 3 seconds."
+  slipstream:
+    name: Slipstream
+    description: "Each stack cuts dodge stamina cost by 5%. Gaining a stack refreshes the 6-second timer. Cap: 6."
+  aim:
+    name: Aim
+    description: "At 10 stacks, consume them to double the damage of the next aimed action."
+  aegis:
+    name: Aegis
+    description: "At 4 stacks, the next hit triggers {aegis_strike}."
+  needle_thread:
+    name: Needle Thread
+    description: "Build up to 5 stacks on one enemy. At full stacks, a charged hit consumes them for 100% base damage, or a parry consumes them for 250% base retaliation damage."
+  black_ice:
+    name: Black Ice
+    description: "Standing on the ice increases Focus gain by 15% and adds 10% Frost buildup to enemies each second per stack. Grows with stacks. Duration: 20 seconds. Cap: 3."
+  retribution:
+    name: Retribution
+    description: "The next attack hit consumes all stacks for 10% retaliation damage each. Cap: 15."
+  soul:
+    name: Soul
+    description: "Charged hits spend 50 stacks for +20% damage and 5% max health recovery. Spell hits spend 100 for +20% damage and 15% recovery. Cap: 100."
+  pestilence:
+    name: Pestilence
+    description: "Enemies within 4 units take 5% Plague damage per second, plus 2% per 10 stacks. Attack hits or new stacks refresh the 4-second duration. Cap: 150."
+  unyielding:
+    name: Unyielding
+    description: "At 6 stacks, attacking or attempting a parry consumes them for an 8-second barrier worth 25% of maximum health. Stacks cannot build during the barrier."
+  frostplate:
+    name: Frostplate
+    description: "Each stack gives +3% Ice damage and +5% damage resistance. Taking a hit clears all stacks. Cap: 6."
+  combo:
+    name: Combo
+    description: "At 7 stacks, your next attack hit triggers {force_palm}. Taking damage removes 2 stacks."
+  conviction:
+    name: Conviction
+    description: "Each stack boosts charged attack damage and the perfect charge window by 5%. A non-perfect dodge or 10 seconds out of combat clears all stacks. Cap: 5."
+  malady:
+    name: Malady
+    description: "Each stack lasts 6 seconds and grants +3% healing efficiency and +1% damage resistance. Cap: 10."
+  rabid:
+    name: Rabid
+    description: "For 10 seconds, gain 20% damage but lose 10% damage resistance."
+  brand:
+    name: Brand
+    description: "Each stack adds 10% damage over time and 8% affliction buildup until combat ends. Cap: 5."
+  heat:
+    name: Heat
+    description: "Each stack grants +4% Fire damage and raises Focus costs by 2%. At 5 stacks, the next spell hit consumes them to trigger {heat_burst}."
+  maniac:
+    name: Maniac
+    description: "For 10 seconds, attacks and rune attacks always crit."
+  bloodlust:
+    name: Bloodlust
+    description: "At 4 stacks, the next attack consumes them, deals and applies Bleed, and gains 25% attack speed and 25% damage (50% against bleeding targets)."
+  vigil:
+    name: Vigil
+    description: "Each stack absorbs damage equal to 0.5% of maximum health, capped at half the incoming hit. Lose one stack per 6 seconds without landing a hit. Cap: 8."
+  spirit_blade:
+    name: Spirit Blade
+    description: "Attacks count as ranged and reach 50% farther. Each stack grants 7% more Focus gain. Duration: 7 seconds. Cap: 3."
+  fortress:
+    name: Fortress
+    description: "Allies and the player inside gain a barrier worth 6% of maximum health each second, up to 30%."
+  surge:
+    name: Surge
+    description: "Each stack adds 1% Lightning damage and 0.5% movement speed. Blocking or taking a hit removes 7 stacks. Cap: 20."
+  tempest_sphere:
+    name: Tempest Sphere
+    description: "Each sphere adds 5% critical chance and 8% critical damage. Spell hits launch all spheres for 100% Lightning damage each. Cap: 3."
+  serration:
+    name: Serration
+    description: "Each stack adds 2.5% damage. Rune attack hits consume all stacks and extract one {blood_blob} per 2 stacks. Cap: 8."
+  mirage:
+    name: Mirage
+    description: "With at least 4 stacks, dodging spends 4 to blink for 50% Physical damage along the path. Blinks can count as perfect dodges. Cap: 8."
+  afterimage:
+    name: Afterimage
+    description: "The next hit repeats for 25% damage and applies on-hit effects again."
+  spears_reach:
+    name: Spear's Reach
+    description: "Basic attacks reach 50% farther. Attacks count as ranged until you block, parry or take a hit."
+  cadence:
+    name: Cadence
+    description: "Each stack reduces the next skill’s stamina cost by 25%. A skill hit consumes all stacks. Cap: 4."
+  necrosis:
+    name: Necrosis
+    description: "Deals 6% of the target’s health as Plague damage each second."
+  pocket_bomb:
+    name: Pocket Bomb
+    description: "Attaches to an enemy. Bombs detonate in sequence for 75% base bomb damage in an area."
+  stormlance:
+    name: Stormlance
+    description: "Lasts 10 seconds. Your next rune attack or aimed action hit sends all lances through the target. Cap: 2."
+  ice_shard:
+    name: Ice Shard
+    description: "The first enemy to step on it takes 150% base Ice damage. Collect it yourself for 8 Focus. Lasts 30 seconds. Cap: 5."
+  plague_rat:
+    name: Plague Rat
+    description: "Spells release one rat every 2 seconds. Each jumps at an enemy and explodes as a bomb for 250% base Plague damage. Cap: 5."
+  blood_blob:
+    name: Blood Blob
+    description: "Collect to recover 4% of maximum health and gain one stack of Serration."
+
+skills:
+  fletchy:
+    name: Fletchy
+    description: "Two dives for 75% damage each, treated as damage over time."
+  force_palm:
+    name: Force Palm
+    description: "The next attack hit releases a physical shockwave for 200% weapon damage to nearby enemies."
+  aegis_strike:
+    name: Aegis Strike
+    description: "Guarantees a critical hit on your next strike."
+  primal_smash:
+    name: Primal Smash
+    description: "At 8 stacks, the next attack hit summons a weapon copy for 200% Physical damage and heavy poise damage within 3 units."
+  heat_burst:
+    name: Heat Burst
+    description: "Hits enemies for 175% base Fire damage."
+
+traits:
+
+  Archer:
+    Kinship:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Basic Attack hits grant 1 {kinship}.\nCharged Attack hits grant 2 {kinship}."
+      tags: "Basic Attack Charged"
+    Fleetfoot:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Ranged Attack hits grant {quick}."
+      tags: "Ranged Attack"
+    Ricochet:
+      category: Utility
+      tier: 1
+      cost: 300
+      description: "Projectiles Ricochet once to a Nearby enemy."
+      tags: "Projectiles Ricochet Nearby"
+    Relentless Hunt:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "Every 5 Ranged Attack hits grant {fervor}."
+      tags: "Ranged Attack"
+    Light Step:
+      category: Defensive
+      tier: 2
+      cost: 500
+      description: "After a Ranged Attack, your next Dodge becomes a {quickstep}."
+      tags: "Ranged Attack Dodge Quickstep"
+    Feather Shot:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Every 3 Ranged Attack hits throw a feather at the target, dealing 60% damage.\nPerfect Charged Attack hits count as 3."
+      tags: "Ranged Attack Perfect Charged"
+    Eagle Eye:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "While in combat with no enemy Nearby, Perfect Charged Attack window is increased by 50%.\nPerfect Charged Attacks always have Damage increased by 10%."
+      tags: "Nearby Perfect Charged Attack Attacks Damage"
+    Composure:
+      category: Defensive
+      tier: 2
+      cost: 800
+      description: "While in combat, gain 1 {razor} every second.\nBeing hit, Blocking an attack or leaving combat removes all {razor}."
+      tags: "Blocking"
+    Perfect Precision:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "Critical Chance is increased by 15% for each Perfect Charged Attack hit in a row, up to 45%.\nAny other Attack hit resets it."
+      tags: "Critical Chance Perfect Charged Attack"
+    Spirit Bond:
+      category: Utility
+      tier: 3
+      cost: 950
+      description: "Every 50 Focus spent grants 4 {kinship}."
+      tags: "Focus"
+    Untouched:
+      category: Defensive
+      tier: 3
+      cost: 1000
+      description: "While in combat, after 5 seconds without being hit or Blocking an attack, Damage Resistance is increased by 10%.\nAfter 10 seconds, gain {bastion} instead.\nBeing hit or Blocking an attack removes the resistance and {bastion}."
+      tags: "Blocking Damage Resistance"
+    Razor Rain:
+      category: Offensive
+      tier: 3
+      cost: 1100
+      description: "Ranged Attack hits grant 2 {razor}.\nSpell hits spend all {razor} to rain feathers on the target, dealing 50% damage for every 4 stacks spent."
+      tags: "Ranged Attack Spell"
+    Keep Distance:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "While no enemy is Nearby, Ranged Attack hits grant 2 {kinship} and Aimed Action hits grant 8."
+      tags: "Nearby Ranged Attack Aimed Action"
+    Talon Strike:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{fletchy} strikes your target once instead of diving twice, dealing 75% damage and attaching 1 {pocket_bomb}.\nIt explodes, dealing 225% base Bomb damage and Medium Poise Damage to enemies around it."
+      tags: "Pocket Bomb Medium Poise Damage"
+    Apex Predator:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{fletchy} grants {tempo} and Critical Chance increased by 15% for 8 seconds instead of diving.\nPerfect Charged Attack hits extend the duration by 2 seconds."
+      tags: "Critical Chance Perfect Charged Attack"
+    Guardian Wing:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{fletchy} attacks 50% faster.\nOnce every 2 minutes, reaching Low Health restores 20% of your Max Health and grants {bastion} for 20 seconds.\nEach {kinship} call reduces this cooldown by 10 seconds."
+      tags: "Low Health {kinship}"
+
+  Assassin:
+    Stakeout:
+      category: Utility
+      tier: 1
+      cost: 100
+      description: "Staying still while Crouching or Sidling grants {sixth_sense}."
+      tags: "Crouching Sidling Sixth Sense"
+    Sentence:
+      category: Offensive
+      tier: 1
+      cost: 250
+      description: "Sneak Attacks deal extra damage equal to 25% of your Backstab Damage, 12% for Ranged Sneak Attacks.\nSneak Backstabs against enemies out of combat have Damage increased by 50%."
+      tags: "Sneak Attacks Backstab Damage Ranged Backstabs"
+    Vanish:
+      category: Defensive
+      tier: 1
+      cost: 350
+      description: "While in combat, after 2 seconds with no enemy Nearby, gain {cloaked}.\nWhile out of combat, Sidling grants {cloaked}."
+      tags: "Nearby {cloaked} Sidling"
+    Veiled Presence:
+      category: Defensive
+      tier: 1
+      cost: 400
+      description: "While Crouching, Movement Speed is increased by 50% and you make no noise.\nEnemies give up searching for you 100% faster."
+      tags: "Crouching Movement Speed Enemies"
+    Killing Intent:
+      category: Offensive
+      tier: 2
+      cost: 500
+      description: "Rear Attacks deal extra damage equal to 5% of your Backstab Damage.\n Backstab Damage is increased by 15%."
+      tags: "Rear Attacks Backstab Damage"
+    Loophole:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Ranged Sneak Attacks apply {vulnerability}.\nMelee Sneak Attacks consume {vulnerability} to have Damage increased by 30%."
+      tags: "Ranged Sneak Attacks Vulnerability Melee Damage"
+    Mistrial:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Being noticed grants {quick}.\nLosing {cloaked} grants {quick} for 2 seconds."
+      tags: "{cloaked}"
+    Echo:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "While Sidling, knocking on a wall creates an illusory echo for 10 seconds.\nEnemies drawn to it ignore other noises and notice you 50% slower."
+      tags: "Sidling Enemies"
+    Apparition:
+      category: Defensive
+      tier: 3
+      cost: 800
+      description: "For 3 seconds after being noticed, your next Attack becomes a Sneak Attack.\nWhile in combat, after 0.5 seconds with no enemy seeing you, gain {cloaked}."
+      tags: "Attack Sneak {cloaked}"
+    Restitution:
+      category: Offensive
+      tier: 3
+      cost: 800
+      description: "Backstabs spend up to 100 Focus and have Damage increased by up to 50%, based on Focus spent.\nKills restore 50% of it, 100% on enemies out of combat."
+      tags: "Backstabs Focus Damage Kills"
+    Death Warrant:
+      category: Utility
+      tier: 3
+      cost: 900
+      description: "You can Backstab Elites and Giants out of combat without Staggering them.\nWhile in combat, you can Backstab them at 50% Stagger instead of full."
+      tags: "Backstab Elites Giants Staggering Stagger"
+    Intangible:
+      category: Defensive
+      tier: 3
+      cost: 1000
+      description: "Perfect Dodges grant {cloaked}."
+      tags: "Perfect Dodges"
+    Ghost Story:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "While out of combat, gain {cloaked}.\nWhile {cloaked}, gain {sixth_sense}."
+      tags: "{cloaked} Sixth Sense"
+    Through the Veil:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While {cloaked}, Basic Attacks blink for a Focus Cost of 25, Charged Attacks for 50.\nThat Attack deals extra damage equal to 15% of your Backstab Damage."
+      tags: "{cloaked} Basic Attacks Focus Cost Charged Attack Backstab Damage"
+    Phantom Limb:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Sneak Backstabs create a shadow that Backstabs another Nearby enemy."
+      tags: "Sneak Backstabs Nearby"
+    Bad Omen:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Starting a Rune Attack no longer breaks {cloaked}, letting it trigger a Sneak Attack.\nWhile {cloaked}, Rune Attacks have Focus Cost increased by 25%."
+      tags: "Rune Attack {cloaked} Sneak Attacks Focus Cost"
+
+  Barbarian:
+    Heavy Hands:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Attack hits grant 1 {primal_smash}, 2 with a two-handed weapon."
+      tags: "Attack Primal Smash"
+    Brawn:
+      category: Utility
+      tier: 1
+      cost: 250
+      description: "Attack Stamina Cost is reduced by 15%."
+      tags: "Attack Stamina Cost"
+    Shrug It Off:
+      category: Defensive
+      tier: 1
+      cost: 400
+      description: "Being hit grants 1 {savagery}."
+      tags: "Savagery"
+    Follow Through:
+      category: Offensive
+      tier: 1
+      cost: 500
+      description: "After Staggering an enemy, your next Attack has Damage increased by 50%."
+      tags: "Staggering Attack Damage"
+    Grudge:
+      category: Defensive
+      tier: 2
+      cost: 600
+      description: "Every 1% of your Max Health lost restores 2% of your Max Stamina."
+      tags: "Health Stamina"
+    Meet It Head On:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Being hit while attacking grants 2 {savagery}."
+      tags: "Savagery"
+    Pain is Fuel:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Damage is increased by 3% for every 10% of your Max Health missing."
+      tags: "Damage Health"
+    Thick Hide:
+      category: Utility
+      tier: 2
+      cost: 800
+      description: "Max Health is increased by 5%.\nWhile at Max {savagery}, Max Health is increased by an extra 15%."
+      tags: "Health Savagery"
+    Savage Swing:
+      category: Offensive
+      tier: 3
+      cost: 800
+      description: "For 8 seconds after being hit, Attack hits grant 1 {savagery}."
+      tags: "Attack Savagery"
+    Pile On:
+      category: Utility
+      tier: 3
+      cost: 1000
+      description: "Attack hits against Staggered enemies grant 3 {savagery}."
+      tags: "Attack Staggered Savagery"
+    Bloodied:
+      category: Defensive
+      tier: 3
+      cost: 1200
+      description: "While your Health is below 70%, Attack hits grant 1 {savagery}."
+      tags: "Health Attack Savagery"
+    Wrath of the Ancients:
+      category: Offensive
+      tier: 3
+      cost: 1200
+      description: "Staggering an enemy unleashes {primal_smash}."
+      tags: "Staggering Primal Smash"
+    Blood Feud:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Max {savagery} is increased by 3 and it lasts 10 seconds, but Damage Resistance is reduced by 2% per stack.\nPerfect Dodges grant 1 {savagery}."
+      tags: "Savagery Damage Resistance Perfect Dodges"
+    Weight of the Ages:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{primal_smash} has Damage increased by 25% for every 30 Weight , up to 350% damage."
+      tags: "Primal Smash Damage Weight"
+    Demon Within:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Reaching Max {savagery} grants Physical and Bleed damage increased by 25% and Damage Resistance increased by 20% for 10 seconds.\nDodging ends it early. When it ends, lose all {savagery}."
+      tags: "Savagery Physical Bleed Damage Resistance Dodging"
+    Earthshaker:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "After unleashing {primal_smash}, your next 3 Attack hits apply {vulnerability} and have Damage increased by 25%.\n{primal_smash} cannot be gained until all hits are used."
+      tags: "Primal Smash Attack Vulnerability Damage"
+
+  Berserker:
+    Wounded Beast:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Regainable Health from the damage you take is increased by 30%.\n Poise Defense is increased by 10."
+      tags: "Regainable Health Poise Defense"
+    Breaking Point:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Every 20% of your Max Health lost grants 1 {rage}."
+      tags: "Health Rage"
+    Double Edged Axe:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Physical damage is increased by 15%, but Physical damage taken is increased by 10%."
+      tags: "Physical"
+    Coup:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "For 3 seconds after being hit, your next hit grants 1 {rage}."
+      tags: "Rage"
+    Grit:
+      category: Defensive
+      tier: 2
+      cost: 500
+      description: "Regainable Health from the damage you take is increased by 30%."
+      tags: "Regainable Health"
+    Open Wounds:
+      category: Utility
+      tier: 2
+      cost: 600
+      description: "Every 10% of your Max Health lost restores 7 Focus ."
+      tags: "Health Focus"
+    Lean In:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Being hit while attacking grants 2 {rage}."
+      tags: "Rage"
+    Battle Hunger:
+      category: Offensive
+      tier: 2
+      cost: 700
+      description: "Spells grant {vampirism} for 5 seconds."
+      tags: "Spells Vampirism"
+    Red Thirst:
+      category: Defensive
+      tier: 3
+      cost: 800
+      description: "While at 15% or more Lifesteal, Regainable Health from the damage you take is increased by 60%."
+      tags: "Lifesteal Regainable Health"
+    See Red:
+      category: Utility
+      tier: 3
+      cost: 800
+      description: "Being hit grants 1 {rage}."
+      tags: "Rage"
+    Berserker's Bargain:
+      category: Utility
+      tier: 3
+      cost: 900
+      description: "If you would become Overexerted, restore 50% of your Max Stamina instead, but lose 20% of your Max Health.\nThis can happen once every 10 seconds."
+      tags: "Overexerted Stamina Health"
+    Struggler's Resolve:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "For 3 seconds after losing Health, your next Attack hit has Damage increased by 1%-20%, based on Max Health lost, and grants 1 {rage}.\n Damage Resistance is reduced by 5%."
+      tags: "Health Attack Damage Rage Resistance"
+    Blood Rite:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "Spells make you Bleed for 6 seconds.\nWhile Bleeding, Physical and Bleed damage are increased by 15%.\nBleed damage you take becomes Regainable Health."
+      tags: "Spells Bleed Bleeding Physical Regainable Health"
+    Blood Rage:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Damage is also increased by 6% and Stamina Cost is reduced by 5% per {rage} stack.\n Regainable Health recovers twice as fast."
+      tags: "Damage Stamina Cost Rage Regainable Health"
+    Monster:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Damage is increased by 3% and Damage Resistance is increased by 2% for every 5% of your Max Health missing, up to 10 times.\nOnly Spell hits recover Regainable Health."
+      tags: "Damage Resistance Health Spell Regainable"
+    Blood Furnace:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Spells turn each {rage} stack into a Barrier of 5% of your Max Health for 6 seconds. After 6 seconds, the Barrier explodes, dealing 80% Physical damage per {rage} stack to enemies hit."
+      tags: "Spells Rage Barrier Health Physical"
+
+  Brute:
+    Bristleback:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Basic Attack hits grant 1 {carapace}, 2 for a Charged Attack."
+      tags: "Basic Attack Carapace Charged"
+    Thick Skin:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Being hit deals 30% base Retaliation damage to the attacker.\n Damage Resistance is increased by 5%."
+      tags: "Retaliation Damage Resistance"
+    Weighted Quills:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Retaliation damage is increased by 5% for every 30 Weight ."
+      tags: "Retaliation Weight"
+    Turtle Up:
+      category: Defensive
+      tier: 1
+      cost: 400
+      description: "Being hit grants 2 {carapace}. Blocking an attack also grants 2 {carapace}."
+      tags: "Carapace Blocking"
+    Old Scores:
+      category: Offensive
+      tier: 2
+      cost: 500
+      description: "Attack hits against enemies that hit you in the last 6 seconds grant 4 {carapace}. Blocked and Parried attacks also count."
+      tags: "Attack Carapace Blocked Parried"
+    Slow Growth:
+      category: Utility
+      tier: 2
+      cost: 600
+      description: "While in combat, gain 1 {carapace} every 3 seconds."
+      tags: "Carapace"
+    Hardened Shell:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Perfect Dodges grant 4 {carapace}.\n Barrier gain is increased by 15%."
+      tags: "Perfect Dodges Carapace Barrier"
+    Quillward:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Every 25 Focus spent grants 2 {carapace}."
+      tags: "Focus Carapace"
+    Spite:
+      category: Defensive
+      tier: 3
+      cost: 800
+      description: "Parries grant 8 {carapace} and deal 60% base Retaliation damage to the attacker."
+      tags: "Parries Carapace Retaliation"
+    Hard Knocks:
+      category: Offensive
+      tier: 3
+      cost: 800
+      description: "Interrupting an enemy grants 1 {carapace}. Perfect Charged Attack hits grant 3 {carapace}."
+      tags: "Interrupting Carapace Perfect Charged Attack"
+    Pincushion:
+      category: Utility
+      tier: 3
+      cost: 900
+      description: "Being hit deals 60% base Retaliation damage to the attacker."
+      tags: "Retaliation"
+    Vengeful Hide:
+      category: Defensive
+      tier: 3
+      cost: 1000
+      description: "Blocking an attack with a Great Shield grants 3 {carapace} and deals 20% base Retaliation damage to the attacker."
+      tags: "Blocking Great Shield Carapace Retaliation"
+    Brittle Shell:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "Unleashing {carapace} deals 60% damage to enemies hit.\nLose 4 Max {carapace}."
+      tags: "Carapace Lose"
+    Thornwake:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Unleashing {carapace} applies {weak} to enemies hit and grants a Barrier of 5% of your Max Health, up to 10%."
+      tags: "Carapace Weak Barrier Health"
+    Skewer:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Blocking an attack at Max {carapace} unleashes it forward, dealing 200% Retaliation damage, 300% for a Parry.\nBeing hit no longer unleashes {carapace}."
+      tags: "Blocking Carapace Retaliation Parry"
+    Stoneshell:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Being hit deals 5% base Retaliation damage per {carapace} stack to the attacker.\nWhile at max stacks, gain a Barrier of 2% of your Max Health every second, up to 10%.\n{carapace} is no longer unleashed."
+      tags: "Retaliation Carapace Barrier Health"
+
+  Cleric:
+    Offering:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Basic Attack hits grant 1 {sanctuary}. Charged Attack hits grant 2 {sanctuary}."
+      tags: "Basic Attack Sanctuary Charged"
+    Toll:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Healing Efficiency is increased by 15%."
+      tags: "Healing Efficiency"
+    Measured Blows:
+      category: Offensive
+      tier: 1
+      cost: 350
+      description: "Spells grant 2 {mend} to you and Nearby allies."
+      tags: "Spells Mend Nearby"
+    Overflow:
+      category: Utility
+      tier: 1
+      cost: 400
+      description: "Excess healing becomes a Barrier, up to 10% of your Max Health."
+      tags: "Excess Barrier Health"
+    War Chant:
+      category: Offensive
+      tier: 2
+      cost: 500
+      description: "Charged Attack hits grant {fervor} to you and Nearby allies."
+      tags: "Charged Attack Nearby"
+    Warding Verse:
+      category: Defensive
+      tier: 2
+      cost: 600
+      description: "Blocking an attack grants 1 {litany} to you and Nearby allies, 2 for a Parry."
+      tags: "Blocking Litany Nearby Parry"
+    Wellspring:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Being healed restores Focus equal to 10% of the healing."
+      tags: "Focus"
+    Tithe:
+      category: Offensive
+      tier: 2
+      cost: 700
+      description: "Every 25 Focus spent grants 1 {sanctuary}."
+      tags: "Focus Sanctuary"
+    Refrain:
+      category: Defensive
+      tier: 3
+      cost: 800
+      description: "Perfect Dodges grant 2 {litany} to you and Nearby allies."
+      tags: "Perfect Dodges Litany Nearby"
+    Open Hand:
+      category: Utility
+      tier: 3
+      cost: 800
+      description: "Every 100 Focus spent grants {clarity} to you and Nearby allies."
+      tags: "Focus Nearby"
+    Devotion:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "Every 25 Focus spent grants 1 {radiant_fire}."
+      tags: "Focus Radiant Fire"
+    Stand Fast:
+      category: Defensive
+      tier: 3
+      cost: 1000
+      description: "Perfect Dodges grant {bastion} to you and Nearby allies."
+      tags: "Perfect Dodges Nearby"
+    Trial by Fire:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "Blocking an attack grants 1 {radiant_fire}. Parries grant 3 {radiant_fire}."
+      tags: "Blocking Radiant Fire Parries"
+    Living Shrine:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{sanctuary} follows you and heals 25% of your Max Focus as Health over 5 seconds, 60% at 10 or more stacks."
+      tags: "Sanctuary Focus Health"
+    Anathema:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{radiant_fire} becomes a constant aura with Damage increased by 25%.\nIts duration is increased by 2 seconds per stack."
+      tags: "Radiant Fire Damage"
+    Aegis Chant:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "The {litany} Barrier is 9% of your Max Health per stack. While at max stacks, Blocking an attack spends all stacks.\nSpending {litany} also grants the Barrier to Nearby allies."
+      tags: "Litany Barrier Health Blocking Spending Nearby"
+
+  Crusader:
+    Circuit Breaker:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Interrupting an enemy grants 1 {stormstrike}, 2 for Staggering it."
+      tags: "Interrupting Stormstrike Staggering"
+    Break Their Will:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Staggering or Knocking Down an enemy applies {weak} to it."
+      tags: "Staggering Knocking Down Weak"
+    Penitent's Breath:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Staggering an enemy restores 50% of your Max Stamina. This can go above your Max Stamina."
+      tags: "Staggering Stamina"
+    Divine Conduit:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "Spell hits create 1 {arc_charge} near the target."
+      tags: "Spell Arc Charge"
+    Storm Infusion:
+      category: Utility
+      tier: 2
+      cost: 500
+      description: "Gain Lightning Infusion."
+      tags: "Lightning Infusion"
+    Martyr's Answer:
+      category: Defensive
+      tier: 2
+      cost: 550
+      description: "Being hit or Blocking an attack restores 1-25 Focus , based on the damage taken."
+      tags: "Blocking Focus"
+    Judgement:
+      category: Utility
+      tier: 2
+      cost: 600
+      description: "Staggering an enemy applies {vulnerability} to it."
+      tags: "Staggering Vulnerability"
+    Consecrated Ground:
+      category: Offensive
+      tier: 2
+      cost: 700
+      description: "Shocking an enemy creates {struck_earth} beneath it for 3 seconds."
+      tags: "Shocking Struck Earth"
+    Divine Endurance:
+      category: Utility
+      tier: 3
+      cost: 800
+      description: "Gain 1 Max Stamina for every 3 Equipment Weight."
+      tags: "Stamina Equipment Weight"
+    Hallowed Ground:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "Staggering an enemy creates {struck_earth} for 6 seconds."
+      tags: "Staggering Struck Earth"
+    Purge the Wicked:
+      category: Utility
+      tier: 3
+      cost: 1000
+      description: "Hits against enemies with at least 75% Poise Damage Stagger them.\nStaggering an enemy creates {struck_earth} for 2 seconds."
+      tags: "Hits Poise Damage Stagger Staggering Struck Earth"
+    Herald of the Storm:
+      category: Offensive
+      tier: 3
+      cost: 1100
+      description: "Staggering an enemy creates 3 {arc_charge}s around it."
+      tags: "Staggering Arc Charges"
+    Storm-Forged Harness:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "While wearing the same material in every armor slot, Interrupting an enemy creates {struck_earth} for 2 seconds."
+      tags: "Interrupting Struck Earth"
+    Battle Hymn:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "{struck_earth} lasts 2 seconds longer and grants {clarity} to allies inside it, once every 10 seconds per ally."
+      tags: "Struck Earth {clarity}"
+    Smiting Ground:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{struck_earth} is larger and deals 150% Lightning damage to enemies inside every second, but lasts half as long."
+      tags: "Struck Earth Lightning"
+    Living Lightning:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Picking up an {arc_charge} also grants 1 {living_lightning}.\n Lightning damage is increased by 5% per stack, and each stack deals 45% Lightning damage to Nearby enemies every 4 seconds.\nMax 5 stacks."
+      tags: "Arc Charge Living Lightning Nearby"
+
+  Cutthroat:
+    Parting Gift:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Attack hits and Spell hits have a 25% chance to attach 1 {pocket_bomb}."
+      tags: "Attack Spell Pocket Bomb"
+    Cherry on Top:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Consuming Food grants a Barrier of 15% of your Max Health. This Barrier does not stack."
+      tags: "Food Barrier Health"
+    Dead Man's Drop:
+      category: Defensive
+      tier: 1
+      cost: 500
+      description: "Perfect Dodges attach 1 {pocket_bomb} to the attacker."
+      tags: "Perfect Dodges Pocket Bomb"
+    Liquid Courage:
+      category: Offensive
+      tier: 1
+      cost: 500
+      description: "Attack hits grant 1 {savor}, 2 with a two-handed weapon."
+      tags: "Attack Savor"
+    Powder Keg:
+      category: Utility
+      tier: 2
+      cost: 600
+      description: "Bomb hits and Aimed Action hits attach 1 {pocket_bomb}."
+      tags: "Bomb Aimed Action Pocket"
+    Sleight of Hand:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Consumables have a 25% chance to not be spent."
+      tags: "Consumables"
+    Breaking Bread:
+      category: Utility
+      tier: 2
+      cost: 800
+      description: "Consuming Food grants 5 {savor}. Using a Bomb grants 3 {savor}."
+      tags: "Food Savor Bomb"
+    On the House:
+      category: Utility
+      tier: 2
+      cost: 900
+      description: "Spells have a 20% chance to refund their Focus cost."
+      tags: "Spells Focus"
+    Light the Fuse:
+      category: Defensive
+      tier: 3
+      cost: 1000
+      description: "Parries attach 3 {pocket_bomb}s to the attacker."
+      tags: "Parries Pocket Bombs"
+    Fool's Fortune:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "Attack hits have a 20% chance for a random effect, 40% with a two-handed weapon: 2 {pocket_bomb}s, 5 {savor}, a Barrier of 15% of your Max Health, or 1 {pocket_bomb} on you that deals damage equal to 15% of your Max Health."
+      tags: "Attack Pocket Bombs Savor Barrier Health Bomb"
+    Devil's Brew:
+      category: Offensive
+      tier: 3
+      cost: 1100
+      description: "Spells grant 10 {savor}, but cause Withdrawal."
+      tags: "Spells Savor Withdrawal"
+    Iron Stomach:
+      category: Defensive
+      tier: 3
+      cost: 1200
+      description: "Blocking an attack grants 2 {savor}.\n Healing Efficiency is increased by 10% and Damage Resistance is increased by 5% for every 5 active {savor} stacks."
+      tags: "Blocking Savor Healing Efficiency Damage Resistance"
+    Addict:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{savor} can be activated at any number of stacks, and can still be gained while it is active. Running out of active {savor} causes Withdrawal."
+      tags: "Savor Running Withdrawal"
+    Unstable Reaction:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{pocket_bomb}s have a 50% chance to explode a second time."
+      tags: "Pocket Bombs"
+    Double or Nothing:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Activating {savor} has a 50% chance to double its stacks. Otherwise, it causes Withdrawal."
+      tags: "Activating Savor Otherwise Withdrawal"
+    Tainted Powder:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Bomb damage has a 25% chance to apply {weak} and a 25% chance to apply {vulnerability}."
+      tags: "Bomb Weak Vulnerability"
+
+  Dragoon:
+    Spear's Reach:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Rune Attack hits from 6 units away and Aimed Action hits grant {spears_reach}."
+      tags: "Rune Attack Aimed Action Spear's Reach"
+    Windstep:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Perfect Dodges grant 3 {slipstream}."
+      tags: "Perfect Dodges Slipstream"
+    Thunder Veil:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "While out of combat, gain {spears_reach}.\n{spears_reach} also grants Lightning Infusion."
+      tags: "Spear's Reach Lightning Infusion"
+    Wind Shear:
+      category: Defensive
+      tier: 1
+      cost: 400
+      description: "Ranged Attack hits grant 1 {slipstream}. Reaching 6 stacks spends them all to grant {aegis_strike}."
+      tags: "Ranged Attack Slipstream Aegis Strike"
+    Stormborne:
+      category: Offensive
+      tier: 2
+      cost: 500
+      description: "Aimed Action hits create 2 {stormlance}s. Killing an enemy with an Aimed Action creates Max {stormlance}s."
+      tags: "Aimed Action Stormlances Killing"
+    Failsafe Landing:
+      category: Defensive
+      tier: 2
+      cost: 600
+      description: "Dodge window is increased by 25%. Perfect Dodges grant {spears_reach}."
+      tags: "Dodge Perfect Dodges Spear's Reach"
+    Tailwind:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Rune Attacks grant 3 {slipstream}. Your other actions have Stamina Cost reduced by 2% per stack.\nBeing hit removes 3 {slipstream}."
+      tags: "Rune Attacks Slipstream Stamina Cost"
+    Aiming Discipline:
+      category: Offensive
+      tier: 2
+      cost: 700
+      description: "Attack hits grant 2 {aim}. Rune Attack hits and Aimed Action hits grant 4 {aim}."
+      tags: "Attack Aim Rune Aimed Action"
+    Feint and Counter:
+      category: Defensive
+      tier: 3
+      cost: 800
+      description: "Max {stormlance}s is increased by 1.\nFor 3 seconds after a Perfect Dodge, your next hit creates 2 {stormlance}s."
+      tags: "Stormlances Perfect Dodge"
+    Studied Kill:
+      category: Utility
+      tier: 3
+      cost: 800
+      description: "After 2 seconds with no enemy Nearby, Aimed Actions have Damage increased by 15% and Focus Cost reduced by 10%.\n{stormlance}s count as Aimed Actions, but don't create new {stormlance}s."
+      tags: "Nearby Aimed Actions Damage Focus Cost Stormlances"
+    Death From Above:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "Spell hits with a Focus Cost of 100 call down a delayed strike on the target that deals 100% base Lightning damage per Max {stormlance}."
+      tags: "Spell Focus Cost Lightning Stormlance"
+    Slipstream Reversal:
+      category: Utility
+      tier: 3
+      cost: 1000
+      description: "While in combat with no enemy Nearby, gain 1 {slipstream} every 2 seconds. Basic Attacks spend 3 {slipstream} to grant {spears_reach}."
+      tags: "Nearby Slipstream Basic Attacks Spear's Reach"
+    Distance Discipline:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "Max {stormlance}s is increased by 1.\nAimed Actions have Damage increased by up to 30%, based on distance to the target."
+      tags: "Stormlances Aimed Actions Damage"
+    Measured Thrust:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Parries no longer remove {spears_reach}.\nThey also create 2 {stormlance}s and launch all your current {stormlance}s at the attacker."
+      tags: "Parries Spear's Reach Stormlances"
+    Skybreaker:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Your next Ranged Attack or Aimed Action also has Damage increased by 5% per {slipstream} stack and spends all {slipstream}."
+      tags: "Ranged Attack Aimed Action Damage Slipstream"
+    Slipstream Recovery:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {slipstream}, Stamina Regeneration is increased by 50%."
+      tags: "Slipstream Stamina Regeneration"
+
+  Fencer:
+    Probing Thrust:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Attack hits apply 1 {needle_thread}."
+      tags: "Attack Needle Thread"
+    Keen Eye:
+      category: Utility
+      tier: 1
+      cost: 250
+      description: "Parry window is increased by 15%."
+      tags: "Parry"
+    Light Footwork:
+      category: Defensive
+      tier: 1
+      cost: 350
+      description: "While your Health is above 90%, Stamina Regeneration is increased by 15%."
+      tags: "Health Stamina Regeneration"
+    Slip the Blade:
+      category: Defensive
+      tier: 1
+      cost: 400
+      description: "Perfect Dodges grant 1 {counterstrike}."
+      tags: "Perfect Dodges"
+    Measured Reply:
+      category: Defensive
+      tier: 2
+      cost: 500
+      description: "For 4 seconds after hitting an enemy, Parries fill the attacker's {needle_thread}."
+      tags: "Parries Needle Thread"
+    Stop Hit:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Perfect Charged Attack hits grant 1 {counterstrike}."
+      tags: "Perfect Charged Attack"
+    Cutting Reply:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Parries deal 80% base Retaliation damage to the attacker."
+      tags: "Parries Retaliation"
+    Still Mind:
+      category: Defensive
+      tier: 2
+      cost: 800
+      description: "Parries restore 20% of your Max Focus."
+      tags: "Parries Focus"
+    Answering Steel:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "For 2 seconds after a Parry, your next hit fills the target's {needle_thread}."
+      tags: "Parry Needle Thread"
+    Unbroken Advance:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "For 5 seconds after a Parry, Attack hits apply 3 {needle_thread}."
+      tags: "Parry Attack Needle Thread"
+    Razor's Edge:
+      category: Utility
+      tier: 3
+      cost: 1100
+      description: "Parries grant Damage increased by 10%. Max 3 stacks.\nBeing hit or Blocking an attack removes all stacks.\n Parry window is reduced by 15%."
+      tags: "Parries Damage Blocking Parry"
+    Time Thrust:
+      category: Defensive
+      tier: 3
+      cost: 1150
+      description: "Parries grant 2 {counterstrike}."
+      tags: "Parries"
+    Through the Guard:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "After a {counterstrike}, your next hit becomes a Critical Hit with Critical Damage increased by 100%."
+      tags: "{counterstrike} Critical Hit Damage"
+    Runic Counter:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{counterstrike} also works during your Spells and always deals 200% base Retaliation damage to the attacker."
+      tags: "{counterstrike} Spells Retaliation"
+    Mortal Point:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Only Parries spend {needle_thread}, killing enemies whose Health is below 20%.\nBosses take 350% base Retaliation damage instead."
+      tags: "Parries Needle Thread Health Bosses Retaliation"
+    Unbroken Flow:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "After each {needle_thread} spend, later spends have base Damage increased by 50%, up to 150%, and you apply double the {needle_thread}.\nBeing hit or Blocking an attack resets the bonus."
+      tags: "Needle Thread Damage Blocking"
+
+  Frost Mage:
+    Shatter Into Pieces:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Every 50% of Frost buildup you apply creates 1 {ice_shard} near the target."
+      tags: "Frost Ice Shard"
+    Veil of Rime:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "While no enemy is Nearby, Skill hits grant a Barrier of 3% of your Max Health, up to 10%."
+      tags: "Nearby Skill Barrier Health"
+    Stillness:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Affliction Buildup is increased by 25%."
+      tags: "Affliction Buildup"
+    Glacial Echo:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "Spell hits against Frozen enemies create 3 {ice_shard}s near the target."
+      tags: "Spell Frozen Ice Shards"
+    Frost Trail:
+      category: Defensive
+      tier: 2
+      cost: 500
+      description: "Perfect Dodges create 2 {ice_shard}s around you."
+      tags: "Perfect Dodges Ice Shards"
+    Creeping Frost:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Freezing an enemy creates 1 {black_ice} beneath you."
+      tags: "Freezing Black Ice"
+    Winter's Calm:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Freezing an enemy restores 25 Focus ."
+      tags: "Freezing Focus"
+    Cold Discipline:
+      category: Utility
+      tier: 2
+      cost: 800
+      description: "Damage Resistance is increased by 5% for every 75 Max Focus ."
+      tags: "Damage Resistance Focus"
+    No Rest in Winter:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "Spells that cost 50 or more Focus create 1 {black_ice} beneath you."
+      tags: "Spells Focus Black Ice"
+    Shardstorm:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "Every 33% of Frost buildup you apply creates 1 {ice_shard} near the target.\nSpell hits also create 1 {ice_shard}."
+      tags: "Frost Ice Shard Spell"
+    Glacier Hoard:
+      category: Utility
+      tier: 3
+      cost: 1100
+      description: "Every 25 Focus spent creates 1 {ice_shard} around you.\nSpells have Focus Cost increased by 10%."
+      tags: "Focus Ice Shard Spells Cost"
+    Heart of Winter:
+      category: Defensive
+      tier: 3
+      cost: 1150
+      description: "Your Focus absorbs up to 25% of every hit you take.\n Focus Gain is reduced by 20%."
+      tags: "Focus"
+    Eternal Winter:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "While in combat, every 4 seconds without being hit creates 1 {black_ice} beneath you.\nBeing hit removes all {black_ice}."
+      tags: "Black Ice"
+    Rime Harvest:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Consuming an {ice_shard} also grants 1 {frostplate}."
+      tags: "Ice Shard Frostplate"
+    Frostburst:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Enemies stepping on your {ice_shard}s create a bigger explosion that deals 225% base Ice damage to enemies hit."
+      tags: "Enemies Ice Shards"
+    Thin Ice:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Each {black_ice} stack deals 20% Ice damage to enemies on it every second."
+      tags: "Black Ice"
+
+  Guardian:
+    Steady Cadence:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Attack hits grant 1 {aegis}."
+      tags: "Attack Aegis"
+    Consecrated Mail:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Gain a Barrier of 1% of your Max Health every second, up to 10%."
+      tags: "Barrier Health"
+    Hallowed Guard:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Blocked hits have Damage reduced by 20%."
+      tags: "Blocked Damage"
+    Suppress:
+      category: Offensive
+      tier: 1
+      cost: 500
+      description: "Attack hits that Interrupt an enemy deal an extra 30% base damage."
+      tags: "Attack Interrupt"
+    Aegis Charge:
+      category: Defensive
+      tier: 2
+      cost: 600
+      description: "Blocking an attack grants 2 {aegis}."
+      tags: "Blocking Aegis"
+    Magnificent Sword:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "While at full Health, Critical Damage is increased by 30%."
+      tags: "Health Critical Damage"
+    Answering Blow:
+      category: Offensive
+      tier: 2
+      cost: 700
+      description: "Charged Attack hits become {aegis_strike}s for 4 seconds after a Block, Parry or Perfect Dodge."
+      tags: "Charged Attack Aegis Strikes Block Parry Perfect Dodge"
+    Take the Weight:
+      category: Defensive
+      tier: 2
+      cost: 800
+      description: "With a shield equipped, Blocking an attack grants 1 {retribution} for every 4% of your Max Health in damage blocked. Parries grant 1 for every 2%."
+      tags: "Blocking Retribution Health Parries"
+    Smite the Fallen:
+      category: Offensive
+      tier: 3
+      cost: 850
+      description: "While at full Health, Attack hits grant 1 {aegis}, 2 for a Charged Attack and 3 for a Perfect Charged Attack."
+      tags: "Health Attack Aegis Charged Perfect"
+    Holy Step:
+      category: Defensive
+      tier: 3
+      cost: 900
+      description: "Perfect Dodges grant 1 {mend}."
+      tags: "Perfect Dodges Mend"
+    Sworn Shield:
+      category: Defensive
+      tier: 3
+      cost: 1000
+      description: "With a shield equipped, Parries grant 4 {aegis}."
+      tags: "Parries Aegis"
+    Guardian Angel:
+      category: Utility
+      tier: 3
+      cost: 1100
+      description: "Reaching Low Health grants a Barrier of 50% of your Max Health until combat ends, once every 3 minutes."
+      tags: "Low Health Barrier"
+    Shield Doctrine:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "Light Shield: Blocking an attack restores 50 Focus , once every 10 seconds.\nMedium Shield: Blocking an attack grants a Barrier of 10% of your Max Health, once every 10 seconds.\nGreat Shield: Blocking an attack grants 5 {retribution}, and you can move while Blocking."
+      tags: "Light Shield Blocking Focus Medium Barrier Health Great Retribution"
+    Divine Repulse:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "While at 4 or more {aegis}, Parries Knock Down the attacker and deal 100% base Retaliation damage to it."
+      tags: "Aegis Parries Knock Down Retaliation"
+    Divine Retribution:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Only Spell hits unleash {retribution}, calling a bolt from the sky on the target that deals 15% Lightning Retaliation damage per stack."
+      tags: "Spell Retribution Lightning Retaliation"
+    Hallowed Bulwark:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Unleashing 15 {retribution} also grants a Barrier of 15% of Max Health to you and allies within 5 units."
+      tags: "Retribution Barrier Health"
+
+  Harbinger:
+    Putrescence:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Hits grant 10 {pestilence}, 15 for a Charged Attack.\nWith a two-handed weapon: 20, and 30 for a Charged Attack."
+      tags: "Hits Pestilence Charged Attack"
+    Grave Debt:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "For 3 seconds after being hit, hits against the attacker heal Health equal to 30% of the damage taken."
+      tags: "Health"
+    Last Rites:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Fatalities heal 15% of your Max Health."
+      tags: "Fatalities Health"
+    Grave Thirst:
+      category: Defensive
+      tier: 1
+      cost: 400
+      description: "Gain {vampirism}."
+      tags: "Vampirism"
+    Vigor Mortis:
+      category: Utility
+      tier: 2
+      cost: 450
+      description: "Gain Plague Infusion."
+      tags: "Plague Infusion"
+    Grave Hunger:
+      category: Offensive
+      tier: 2
+      cost: 500
+      description: "Basic Attacks and Charged Attacks grant 10 {soul}, but cost 2% of your Max Health."
+      tags: "Basic Attacks Charged Soul Health"
+    Mortification:
+      category: Defensive
+      tier: 2
+      cost: 550
+      description: "Every 1% of your Max Health lost grants 2 {soul}."
+      tags: "Health Soul"
+    Deathwatch:
+      category: Utility
+      tier: 2
+      cost: 600
+      description: "Fatalities grant 50 {soul}."
+      tags: "Fatalities Soul"
+    Carrion Air:
+      category: Defensive
+      tier: 3
+      cost: 850
+      description: "While an enemy is Nearby, gain 5 {pestilence} every second."
+      tags: "Nearby Pestilence"
+    Festering:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "Perfect Charged Attack hits grant 40 {pestilence}."
+      tags: "Perfect Charged Attack Pestilence"
+    Plague Wind:
+      category: Utility
+      tier: 3
+      cost: 1100
+      description: "Every 10 Focus spent grants 10 {pestilence}, but costs 1% of your Max Health."
+      tags: "Focus Pestilence Health"
+    Harrowing:
+      category: Defensive
+      tier: 3
+      cost: 1150
+      description: "While in combat and below 70% of your Max Health, gain 8 {soul} every second.\n Damage Resistance is increased by 0.2%-20%, based on {soul} stacks."
+      tags: "Health Soul Damage Resistance"
+    Reap What You Sow:
+      category: Offensive
+      tier: 4
+      cost: 1200
+      description: "Spell hits consume all Infection. Consuming an Infected enemy grants 100 {soul}."
+      tags: "Spell Infection Infected Soul"
+    Reaper's Shroud:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Max {pestilence} is increased by 50 and it executes enemies whose Health is below 1% for every 20 stacks."
+      tags: "Pestilence Health"
+    Feed It With My Own Flesh:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{pestilence} has Damage increased by 50%. While an enemy is Nearby, {pestilence} never fades, but drains 1% of your Max Health every second. This cannot kill you."
+      tags: "Pestilence Damage Nearby Health"
+    Wasting Plague:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at 100 or more {pestilence}: Lifesteal is increased by 15% and hits apply {weak}."
+      tags: "Pestilence Lifesteal Weak"
+
+  Knight:
+    Long Edge:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Attack hits grant 1 {unyielding}, 2 with a two-handed weapon."
+      tags: "Attack Unyielding"
+    Unbreakable:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Damage Resistance is increased by 10%."
+      tags: "Damage Resistance"
+    Second Wind:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Once every 60 seconds, reaching Low Health heals 25% of your Max Health over 3 seconds."
+      tags: "Low Health"
+    Pike Breaker:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "While in combat with 2 or more enemies, gain {bastion}."
+      tags: "{bastion}"
+    Dig In:
+      category: Defensive
+      tier: 2
+      cost: 500
+      description: "Becoming Overexerted grants {bastion}."
+      tags: "Overexerted"
+    Answering Cut:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Charged Attacks have Damage increased by 10%."
+      tags: "Charged Attacks Damage"
+    Heavy Plate:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Damage Resistance is increased by 2% for every 30 Weight , up to 10%."
+      tags: "Damage Resistance Weight"
+    Crossguard:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Parry attempts grant {bastion} for 2 seconds. Parries grant 6 {unyielding}."
+      tags: "Parry Parries Unyielding"
+    Murder Stroke:
+      category: Offensive
+      tier: 3
+      cost: 800
+      description: "Charged Attack hits grant 1 {unyielding}, 2 with a two-handed weapon.\nAfter unleashing {unyielding}, your next Charged Attack has Damage increased by 10%."
+      tags: "Charged Attack Unyielding Damage"
+    Full Swing:
+      category: Defensive
+      tier: 3
+      cost: 800
+      description: "Charged Attacks grant a Barrier of 15% of your Max Health until the attack ends."
+      tags: "Charged Attacks Barrier Health"
+    Groundbreaker:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "Charged Attack hits create a shockwave that deals 60% Physical damage to enemies around the impact.\nCharged Attacks have Wind-up Duration increased by 33%."
+      tags: "Charged Attack Physical Attacks Wind-up Duration"
+    Iron Will:
+      category: Utility
+      tier: 3
+      cost: 1000
+      description: "Damage Resistance is increased by 3% for every 10% of Max Health missing."
+      tags: "Damage Resistance Health"
+    Complete Harness:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "While wearing full Plate, Barrier gain is increased by 20%.\nWhile also in combat, gain 1 {unyielding} every 4 seconds."
+      tags: "Plate Barrier Unyielding"
+    Juggernaut:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While the {unyielding} Barrier lasts, Attack damage is increased by 20%."
+      tags: "Unyielding Barrier Attack"
+    Rebuke:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Parry attempts that unleash {unyielding} create a shockwave that deals 100% damage and Light Poise Damage to enemies hit."
+      tags: "Parry Unyielding Light Poise Damage"
+    Colossus:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Max {unyielding} is increased by 2.\nThe {unyielding} Barrier is 30% of your Max Health. If it ends with Barrier left, heal 10% of your Max Health."
+      tags: "Unyielding Barrier Health"
+
+  Marauder:
+    Glacial Charge:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Every 3 Basic Attack hits grant 1 {winters_bite}."
+      tags: "Basic Attack Winter's Bite"
+    Rimeskin:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Being hit or Blocking a hit grants {fervor}."
+      tags: "Blocking"
+    Frost Rites:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Spells grant 3 {frostplate}."
+      tags: "Spells Frostplate"
+    Rime Shell:
+      category: Defensive
+      tier: 1
+      cost: 400
+      description: "Freezing an enemy grants a Barrier of 10% of your Max Health."
+      tags: "Freezing Barrier Health"
+    King:
+      category: Utility
+      tier: 2
+      cost: 500
+      description: "Gain Ice Infusion."
+      tags: "Ice Infusion"
+    Winter King:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Shattering an enemy creates 3 {ice_shard}s around it."
+      tags: "Shattering Ice Shards"
+    Frozen Bulwark:
+      category: Defensive
+      tier: 2
+      cost: 800
+      description: "Perfect Dodges and Blocking an attack grant 2 {frostplate}."
+      tags: "Perfect Dodges Blocking Frostplate"
+    Cold Blood:
+      category: Offensive
+      tier: 2
+      cost: 800
+      description: "Shattering an enemy grants 3 {winters_bite}."
+      tags: "Shattering Winter's Bite"
+    Rime Crown:
+      category: Defensive
+      tier: 3
+      cost: 900
+      description: "While in combat and wearing the same material in every armor slot, gain 1 {frostplate} every 2 seconds."
+      tags: "Frostplate"
+    Frostforged:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "Charged Attacks always gain the {winters_bite} bonus without spending {winters_bite}."
+      tags: "Charged Attacks Winter's Bite"
+    Wolf of Winter:
+      category: Offensive
+      tier: 3
+      cost: 1050
+      description: "While your weapon has no elemental infusion, Physical hits grant 1 {winters_bite}."
+      tags: "Physical Winter's Bite"
+    Avalanche:
+      category: Offensive
+      tier: 3
+      cost: 1100
+      description: "Shattering an enemy deals 200% base Ice damage to enemies around it."
+      tags: "Shattering Ice"
+    Savage Winter:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "Being hit grants 2 {savagery}.\nYour {savagery} grants Ice damage instead of Physical damage."
+      tags: "Savagery Ice Physical"
+    Shed Winter:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Losing {frostplate} creates 3 {ice_shard}s around you.\nEach stack lost deals 50% base Ice damage to enemies around you."
+      tags: "Frostplate Ice Shards"
+    Glacial Heart:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Shattering an enemy grants a Barrier of 2% of your Max Health per {frostplate} stack, up to 20%."
+      tags: "Shattering Barrier Health Frostplate"
+    Winter's Mantle:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Ice damage is increased by an extra 4% per {frostplate} stack."
+      tags: "Ice Frostplate"
+
+  Monk:
+    Way of the Fist:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Attack hits grant 2 {combo}."
+      tags: "Attack Combo"
+    Second Breath:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Perfect Dodges and Parries restore 20 Stamina ."
+      tags: "Perfect Dodges Parries Stamina"
+    One-Two:
+      category: Offensive
+      tier: 1
+      cost: 350
+      description: "After completing a Basic Attack chain, your next Skill has Damage increased by 50%."
+      tags: "Basic Attack Skill Damage"
+    Unbroken Form:
+      category: Utility
+      tier: 1
+      cost: 400
+      description: "While in combat, Attack hits grant a Barrier of 2% of your Max Health, up to 10%."
+      tags: "Attack Barrier Health"
+    Counterflow:
+      category: Defensive
+      tier: 2
+      cost: 500
+      description: "For 3 seconds after a Perfect Dodge, Attack hits grant 2 extra {combo}."
+      tags: "Perfect Dodge Attack Combo"
+    Cadence:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Attack hits grant 1 {cadence}."
+      tags: "Attack Cadence"
+    Rushing Water:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "After a Spell, your next 2 Attacks have Attack Speed increased by 20%."
+      tags: "Spell Attacks Attack Speed"
+    Open Palm:
+      category: Defensive
+      tier: 2
+      cost: 800
+      description: "Parries grant 4 {cadence}."
+      tags: "Parries Cadence"
+    Wind Walker:
+      category: Utility
+      tier: 3
+      cost: 900
+      description: "While your Weight is below 60, Attack hits grant 1 {cadence}."
+      tags: "Weight Attack Cadence"
+    Master of Forms:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "Attack hits, Skill hits and Spell hits grant 2 {combo}.\nBeing hit removes all {combo}."
+      tags: "Attack Skill Spell Combo"
+    Still Water:
+      category: Defensive
+      tier: 3
+      cost: 1100
+      description: "Parries grant 6 {combo}."
+      tags: "Parries Combo"
+    Unbroken Chain:
+      category: Utility
+      tier: 3
+      cost: 1150
+      description: "While in combat, Skill hits and Spell hits grant Damage increased by 3%, up to 15%.\nBeing hit resets the bonus."
+      tags: "Skill Spell Damage"
+    Hand of the Tiger:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Skills that spend 4 {cadence} become Critical Hits with Critical Damage increased by 100%."
+      tags: "Skills Cadence Critical Hits Damage"
+    Hand of Thunder:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "After {force_palm}, your next Skill hit unleashes {force_palm} again, dealing 60% damage to enemies hit."
+      tags: "{force_palm} Skill"
+    Hand of Fury:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Each {force_palm} in a row has Damage increased by 40%, up to 120% after 3 in a row.\nBeing hit resets the bonus."
+      tags: "{force_palm} Damage"
+    Hand of the Elements:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{combo} unleashes {force_palm} on Skill hits instead of Attack hits.\nEach {force_palm} grants the next element's Infusion and Elemental Damage increased by 6%, up to 24%."
+      tags: "Combo {force_palm} Skill Attack Infusion Elemental Damage"
+
+  Paladin:
+    Rite of Embers:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Every 25 Focus spent on Spells grants 1 {zealots_flame}."
+      tags: "Focus Spells Zealot's Flame"
+    Tempering Blows:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Being hit grants 1 {conviction}, 2 while winding up a Charged Attack."
+      tags: "Conviction Charged Attack"
+    Forging Blows:
+      category: Offensive
+      tier: 1
+      cost: 350
+      description: "Charged Attack hits grant 1 {conviction}, 2 for a Perfect Charged Attack."
+      tags: "Charged Attack Conviction Perfect"
+    Ward of Embers:
+      category: Utility
+      tier: 1
+      cost: 400
+      description: "Burning an enemy grants {bastion}."
+      tags: "Burning"
+    Counterweight:
+      category: Defensive
+      tier: 2
+      cost: 500
+      description: "Being hit during a Charged Attack gives it Damage increased by 25% and Poise Damage increased by 50%."
+      tags: "Charged Attack Damage Poise"
+    Stoke the Flames:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Every 3 hits grant 1 {radiant_fire}. Charged Attack hits count as 3."
+      tags: "Radiant Fire Charged Attack"
+    Mercy of Embers:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Burning an enemy grants 1 {mend}."
+      tags: "Burning Mend"
+    Oath of Embers:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Gain Fire Infusion."
+      tags: "Fire Infusion"
+    Zealous Cadence:
+      category: Utility
+      tier: 3
+      cost: 800
+      description: "Perfect Charged Attacks and Perfect Dodges grant {tempo}."
+      tags: "Perfect Charged Attacks Dodges"
+    Incandescence:
+      category: Offensive
+      tier: 3
+      cost: 800
+      description: "Perfect Charged Attack hits grant 2 {radiant_fire}.\n{radiant_fire} has Damage increased by 12.5% against enemies you Blocked or were hit by in the last 3 seconds."
+      tags: "Perfect Charged Attack Radiant Fire Damage Blocked"
+    Afterglow:
+      category: Defensive
+      tier: 3
+      cost: 900
+      description: "Every 20% of Max Health healed grants 1 {radiant_fire}."
+      tags: "Health Radiant Fire"
+    Zealous Grace:
+      category: Defensive
+      tier: 3
+      cost: 1000
+      description: "Perfect Dodges and Blocking an attack grant 2 {conviction}.\nDodging removes only 2 {conviction}."
+      tags: "Perfect Dodges Blocking Conviction Dodging"
+    Everglow:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "{radiant_fire} activates only at 3 stacks.\nIt reaches 6 units, deals 100% damage and grants {mend} to you and allies inside."
+      tags: "Radiant Fire Mend"
+    Final Ember:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{radiant_fire} no longer activates on its own. Its stacks last 10 seconds, refreshed by gaining a stack. Rune Attacks unleash all stacks at once, dealing more damage per stack."
+      tags: "Radiant Fire Rune Attacks"
+    Ascend to Grace:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {conviction}, Perfect Charged Attack window is increased by 50% instead of 25%, and Perfect Charged Attacks grant {clarity}."
+      tags: "Conviction Perfect Charged Attack Attacks {clarity}"
+    Hammerfall:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {conviction}, Perfect Charged Attack hits spend all {conviction} to create a shockwave that deals 150% Physical damage to enemies around the impact."
+      tags: "Conviction Perfect Charged Attack Physical"
+
+  Plaguebearer:
+    Incubation:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Every 20% of Infection buildup you apply grants 1 {malady}."
+      tags: "Infection Malady"
+    Plague Mask:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Hits against Infected enemies grant Max Health increased by 2%, 3% with a two-handed weapon, until combat ends. Max 5 stacks."
+      tags: "Hits Infected Health"
+    Open Vein:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Skills have Damage increased by 20% and grant 1 {malady}, but cost 2% of your Max Health."
+      tags: "Skills Damage Malady Health"
+    Epidemic:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "Infecting an enemy grants 1 {plague_rat}."
+      tags: "Infecting Plague Rat"
+    Quarantine:
+      category: Defensive
+      tier: 2
+      cost: 500
+      description: "While no enemy is Nearby, Spell hits grant 3 {malady}."
+      tags: "Nearby Spell Malady"
+    Plague Kiss:
+      category: Utility
+      tier: 2
+      cost: 1000
+      description: "Infected enemies you hit are {weak} for as long as their Infection lasts."
+      tags: "Infected Weak Infection"
+    Rabies:
+      category: Offensive
+      tier: 2
+      cost: 800
+      description: "Spell hits that cost 50 or more Focus consume the target's Infection to grant {rabid}."
+      tags: "Spell Focus Infection Rabid"
+    Carrier:
+      category: Defensive
+      tier: 2
+      cost: 900
+      description: "Every 10% of Max Health lost grants 1 {plague_rat}."
+      tags: "Health Plague Rat"
+    Devour:
+      category: Utility
+      tier: 3
+      cost: 700
+      description: "While an Infected enemy is fighting you, gain 1 {mend} every 6 seconds."
+      tags: "Infected Mend"
+    Feeding Time:
+      category: Offensive
+      tier: 3
+      cost: 1100
+      description: "Spells grant 2 {plague_rat}s, but cost 15% of your Max Health."
+      tags: "Spells Plague Rats Health"
+    Bad Blood:
+      category: Defensive
+      tier: 3
+      cost: 1150
+      description: "Spells grant 5 {malady}, but cost 10% of your Max Health."
+      tags: "Spells Malady Health"
+    Bloodletting:
+      category: Defensive
+      tier: 3
+      cost: 1150
+      description: "Focus Cost is reduced by 15%.\nSpells cost 8% of your Max Health."
+      tags: "Focus Cost Spells Health"
+    Outbreak:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "While at Max {malady}, Spells create an outbreak for 6 seconds.\nEvery second while an enemy is Nearby, the outbreak spends 2 {malady} to deal 80% base Plague damage, but costs 2% of your Max Health."
+      tags: "Malady Spells Nearby Plague Health"
+    Rat King:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Every 2 {plague_rat}s you release create 1 extra {plague_rat}."
+      tags: "Plague Rats Rat"
+    It Festers:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {malady}, Lifesteal is increased by 10% and Damage is increased by 20%, but Damage Resistance is reduced by 25%."
+      tags: "Malady Lifesteal Damage Resistance"
+    Patient Zero:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {malady}, your next Spell hit spends all {malady} to apply {necrosis} for 6 seconds. {necrosis} deals 6% of the target's Health as Plague damage every second."
+      tags: "Malady Spell Necrosis Health Plague"
+
+  Pyromancer:
+    Kindling:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Each Burning enemy grants you 1 {brand} every second."
+      tags: "Burning Brand"
+    Ember Ward:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Burning an enemy grants a Barrier of 10% of your Max Health."
+      tags: "Burning Barrier Health"
+    Wildfire:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Damage Over Time is increased by 20%."
+      tags: "Damage Over Time"
+    Combustion:
+      category: Offensive
+      tier: 1
+      cost: 500
+      description: "Burning an enemy unleashes a {heat_burst} on it."
+      tags: "Burning Heat Burst"
+    Heat Haze:
+      category: Defensive
+      tier: 2
+      cost: 600
+      description: "While no enemy is Nearby, Spell hits grant 2 {heat}."
+      tags: "Nearby Spell Heat"
+    Stoke:
+      category: Offensive
+      tier: 2
+      cost: 700
+      description: "Burning an enemy applies {vulnerability} to it until its Burn ends."
+      tags: "Burning Vulnerability Burn"
+    Bellows:
+      category: Utility
+      tier: 2
+      cost: 800
+      description: "Skills grant 1 {heat}."
+      tags: "Skills Heat"
+    Phoenix Flame:
+      category: Utility
+      tier: 2
+      cost: 800
+      description: "Burning enemies restore 10 Focus to you every 5 seconds."
+      tags: "Burning Focus"
+    To Ashes With Them:
+      category: Utility
+      tier: 3
+      cost: 900
+      description: "If your Burn would kill an enemy within 5 seconds, that enemy is executed instead, restoring 25 Focus and unleashing a {heat_burst}."
+      tags: "Burn Focus Heat Burst"
+    Everburn:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "Every 20% of Burn buildup you apply grants 1 {brand}."
+      tags: "Burn Brand"
+    Watchfire:
+      category: Defensive
+      tier: 3
+      cost: 1100
+      description: "Burning yourself grants Max {brand}.\nSkills add 20% to your Burn buildup."
+      tags: "Burning Brand Skills Burn"
+    Hellfire Rite:
+      category: Offensive
+      tier: 3
+      cost: 1100
+      description: "Spell hits grant 1 {heat}, 3 against Burning enemies."
+      tags: "Spell Heat Burning"
+    Eternal Furnace:
+      category: Defensive
+      tier: 4
+      cost: 1200
+      description: "While in combat, every second gain 1 {heat}, but add 10% to your Burn buildup. Spells remove all your buildup."
+      tags: "Heat Burn Spells"
+    Pride of the Sun:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Max {heat} is increased by 5.\nWhile above 5 stacks, Spells unleash a {heat_burst} and spend only 1 stack."
+      tags: "Heat Spells Burst"
+    Cinder Trail:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "At 5 {brand}, Burning enemies leave a fire trail. Enemies inside take 25% base Fire damage every second."
+      tags: "Brand Burning Enemies Fire"
+    Azurefire:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {brand}, your Burn turns blue and has Damage increased by 100%. While Burning, Fire damage is increased by 20%."
+      tags: "Brand Burn Damage Burning Fire"
+
+  Rogue:
+    Relentless:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Hits grant 2 {razor}, 4 from behind."
+      tags: "Hits {razor}"
+    Blindside:
+      category: Offensive
+      tier: 1
+      cost: 250
+      description: "Rear Attacks and Sneak Attacks have Critical Chance increased by 40%."
+      tags: "Rear Attacks Sneak Critical Chance"
+    Endless Dance:
+      category: Defensive
+      tier: 1
+      cost: 350
+      description: "Landing 4 Attack hits within 10 seconds grants {fervor}."
+      tags: "Attack"
+    Deep Cuts:
+      category: Utility
+      tier: 1
+      cost: 400
+      description: "Critical Damage is increased by 20%."
+      tags: "Critical Damage"
+    Treacherous Blade:
+      category: Offensive
+      tier: 2
+      cost: 500
+      description: "For 3 seconds after a Perfect Dodge, hits grant 5 {razor}."
+      tags: "Perfect Dodge {razor}"
+    Fancy Footwork:
+      category: Defensive
+      tier: 2
+      cost: 600
+      description: "Perfect Dodges grant {fervor} and restore 15% of your Max Stamina."
+      tags: "Perfect Dodges Stamina"
+    Sharpened Evasion:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Dodge window is increased by 25%. Perfect Dodges grant 3 {razor}."
+      tags: "Dodge Perfect Dodges {razor}"
+    Blood Rush:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Being noticed grants {fervor}. Attack hits extend it by 1 second.\n{fervor} also grants Bleed Infusion."
+      tags: "Attack Bleed Infusion"
+    Death by a Thousand Cuts:
+      category: Offensive
+      tier: 3
+      cost: 800
+      description: "Attack hits against Bleeding enemies consume 15% of the target's Bleed to deal 30% Bleed damage."
+      tags: "Attack Bleeding Bleed"
+    Ragged Cuts:
+      category: Offensive
+      tier: 3
+      cost: 800
+      description: "For 5 seconds after a Rune Attack, Attacks gain the {bloodlust} bonus."
+      tags: "Rune Attack Attacks Bloodlust"
+    Lightfooted:
+      category: Defensive
+      tier: 3
+      cost: 900
+      description: "While at 50% or less equipment load, your Dodge becomes a {quickstep}."
+      tags: "Dodge Quickstep"
+    Adrenaline Spike:
+      category: Utility
+      tier: 3
+      cost: 1000
+      description: "Every 4 Critical Hits grant {clarity}."
+      tags: "Critical Hits"
+    Over the Edge:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Reaching Max {razor} grants {maniac}.\n{razor} doesn't decay while {maniac} lasts, but is completely lost once it ends."
+      tags: "Maniac"
+    Cruel Verdict:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {razor}, your next Spell becomes a Critical Hit and spends all {razor}."
+      tags: "{razor} Spell Critical Hit"
+    Bleed Out:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Critical Hits against Bleeding enemies have Critical Damage increased by 50%."
+      tags: "Critical Hits Bleeding Damage"
+    Killing Rhythm:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Critical Hits spend 5 {razor} to have Critical Damage increased by 40%."
+      tags: "Critical Hits {razor} Damage"
+
+  Sentinel:
+    Warden's Reach:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Every 2 Attack hits grant 1 {spirit_blade}."
+      tags: "Attack Spirit Blade"
+    Unbroken Watch:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Armor is increased by 15%."
+      tags: "Armor"
+    Tireless Watch:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "While in combat, heal 1% of your Max Health every second."
+      tags: "Health"
+    Holdfast:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "Staggering an enemy creates a {fortress} for 3 seconds."
+      tags: "Staggering Fortress"
+    Trade Blows:
+      category: Defensive
+      tier: 2
+      cost: 600
+      description: "Being hit grants 2 {vigil}. Parries grant 6 {vigil}."
+      tags: "Vigil Parries"
+    Iron Burden:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Max Health is increased by 3% for every 30 Weight , up to 15%."
+      tags: "Health Weight"
+    Standfast:
+      category: Defensive
+      tier: 2
+      cost: 800
+      description: "Parries create a {fortress} for 5 seconds."
+      tags: "Parries Fortress"
+    Long Vigil:
+      category: Utility
+      tier: 2
+      cost: 900
+      description: "Spells grant 2 {vigil}."
+      tags: "Spells Vigil"
+    Oathspear:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "Spells with a Focus Cost of 100 create a {fortress} for 6 seconds."
+      tags: "Spells Focus Cost Fortress"
+    Spirit Reserve:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "While your Focus is above 125, you always have at least 3 {spirit_blade}s."
+      tags: "Focus Spirit Blades"
+    Wall of Iron:
+      category: Defensive
+      tier: 3
+      cost: 1100
+      description: "While at 140 or more Weight, being hit grants Max {vigil}."
+      tags: "Weight Vigil"
+    Unfelled:
+      category: Utility
+      tier: 3
+      cost: 1100
+      description: "Being hit for more than 20% of your Max Health spreads the damage over 4 seconds and grants 1 {mend}."
+      tags: "Health Mend"
+    Hold the Line:
+      category: Offensive
+      tier: 4
+      cost: 1200
+      description: "Staggering an enemy grants Max {vigil}."
+      tags: "Staggering Vigil"
+    The Last Bastion:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "A {fortress} also grants {bastion} to everyone inside and deals 30% base damage to enemies inside every second."
+      tags: "Fortress {bastion}"
+    Living Steel:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {vigil}, Parries spend all {vigil} to heal you and Nearby allies for 20% of Max Health."
+      tags: "Vigil Parries Nearby Health"
+    Twin Spirit:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "For 8 seconds after a Spell with a Focus Cost of 100 at 3 {spirit_blade}s, Basic Attacks strike a second time for 30% of their damage.\nThen all {spirit_blade}s are lost."
+      tags: "Spell Focus Cost Spirit Blades Basic Attacks"
+
+  Storm Bringer:
+    Conductor:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Every 100% of Shock buildup you apply grants 1 {tempest_sphere}."
+      tags: "Shock Tempest Sphere"
+    Insulated:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Shocking an enemy grants a Barrier of 5% of your Max Health, up to 10%."
+      tags: "Shocking Barrier Health"
+    Live Wire:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Skill hits restore 5 Focus ."
+      tags: "Skill Focus"
+    Arc Step:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "Skill hits grant 3 {surge}."
+      tags: "Skill Surge"
+    Thunderclap:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Shocking an enemy grants 8 {surge}."
+      tags: "Shocking Surge"
+    Grounding Rod:
+      category: Defensive
+      tier: 2
+      cost: 700
+      description: "Shocking an enemy applies {weak} to it."
+      tags: "Shocking Weak"
+    Capacitor:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Every 50 Focus spent on Spells grants 1 {tempest_sphere}."
+      tags: "Focus Spells Tempest Sphere"
+    Razor Gale:
+      category: Utility
+      tier: 2
+      cost: 900
+      description: "Inflicting an Affliction on an enemy grants 6 {razor}."
+      tags: "Inflicting Affliction"
+    Flashpoint:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "Critical Hits grant 7 {surge}."
+      tags: "Critical Hits Surge"
+    Stormcrown:
+      category: Offensive
+      tier: 3
+      cost: 1100
+      description: "While your Focus is above 100, Spell hits, Critical Hits and every 100% of Shock buildup you apply grant 1 {tempest_sphere}."
+      tags: "Focus Spell Critical Hits Shock Tempest Sphere"
+    Weathered Storm:
+      category: Utility
+      tier: 3
+      cost: 1150
+      description: "Hits grant 2 {surge}, 4 with a two-handed weapon.\nBeing hit or Blocking an attack removes only 2 stacks, but {surge} bonuses are halved."
+      tags: "Hits Surge Blocking"
+    Calm Before the Storm:
+      category: Defensive
+      tier: 3
+      cost: 1200
+      description: "Spell hits against distant enemies grant 10 {surge}.\nBeing hit or Blocking an attack removes all {surge}."
+      tags: "Spell Surge Blocking"
+    Tempest Conduit:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "Spells no longer spend {tempest_sphere}s when launching them."
+      tags: "Spells Tempest Spheres"
+    Eye of the Storm:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Spells no longer launch {tempest_sphere}s.\nAt 3 Spheres, they orbit you for 8 seconds, each dealing 20% damage."
+      tags: "Spells Tempest Spheres"
+    Stormcaller:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Max {tempest_sphere}s is increased by 2, but they launch only at 3 or more.\nLaunching them creates {struck_earth} for 3 seconds."
+      tags: "Tempest Spheres Launching Struck Earth"
+    Overclock:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "While at Max {surge}, Shock buildup is increased by 100%."
+      tags: "Surge Shock"
+
+  Warlord:
+    Hack:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Attack hits grant 1 {bloodlust}, 2 with a two-handed weapon."
+      tags: "Attack Bloodlust"
+    Coagulate:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Every 10% of your Max Health lost grants 2 {serration}."
+      tags: "Health Serration"
+    Blood Drinker:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "Lifesteal is increased by 10% against Bleeding enemies."
+      tags: "Lifesteal Bleeding"
+    First Cut:
+      category: Offensive
+      tier: 1
+      cost: 400
+      description: "Every 50% of Bleed buildup you apply grants 1 {serration}."
+      tags: "Bleed Serration"
+    Bloodiron:
+      category: Utility
+      tier: 2
+      cost: 500
+      description: "Gain Bleed Infusion."
+      tags: "Bleed Infusion"
+    Blood Rain:
+      category: Offensive
+      tier: 2
+      cost: 600
+      description: "Rune Attack hits rip out 2 {blood_blob}s."
+      tags: "Rune Attack Blood Blobs"
+    Reckless Butcher:
+      category: Utility
+      tier: 2
+      cost: 700
+      description: "Damage is increased by 10% against Bleeding enemies."
+      tags: "Damage Bleeding"
+    Gutting Step:
+      category: Defensive
+      tier: 2
+      cost: 800
+      description: "Perfect Dodges grant 2 {serration}."
+      tags: "Perfect Dodges Serration"
+    Tear Them Apart:
+      category: Offensive
+      tier: 3
+      cost: 900
+      description: "Charged Attacks always gain the {bloodlust} bonus, but cost 20% of your Max Health."
+      tags: "Charged Attacks Bloodlust Health"
+    Blood Offering:
+      category: Utility
+      tier: 3
+      cost: 1000
+      description: "Rune Attacks grant 2 {serration}, but cost 5% of your Max Health.\nRune Attack hits spend {serration} only at max stacks."
+      tags: "Rune Attacks Serration Health Attack"
+    Master of Battle:
+      category: Offensive
+      tier: 3
+      cost: 1100
+      description: "Attack hits, Rune Attack hits, Parries and Perfect Dodges grant 1 {bloodlust}, 2 with a two-handed weapon.\nBeing hit removes all {bloodlust}."
+      tags: "Attack Rune Parries Perfect Dodges Bloodlust"
+    Blood Debt:
+      category: Defensive
+      tier: 3
+      cost: 1200
+      description: "Perfect Dodges grant 3 {serration} and Parries grant 4.\nBeing hit adds 50% to your Bleed buildup."
+      tags: "Perfect Dodges Serration Parries Bleed"
+    Choice Cuts:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "Rune Attack hits rip out 1 {blood_blob} for every 4 {serration} spent instead of 2, but {blood_blob}s come in three random sizes.\nSmall heals 4% of your Max Health, Medium heals 6% and grants {fervor}, Large heals 8% and grants {clarity}."
+      tags: "Rune Attack Blood Blob Serration Blobs Small Health Medium {fervor} Large {clarity}"
+    Gut Rip:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Unleashing {bloodlust} also rips out 2 {blood_blob}s."
+      tags: "Bloodlust Blood Blobs"
+    Butcher's Verdict:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "For 5 seconds after unleashing {bloodlust}, your next Rune Attack also gains the {bloodlust} bonus."
+      tags: "Bloodlust Rune Attack"
+    Red Rupture:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "{blood_blob}s explode 1 second after landing, dealing 50% base Bleed damage to enemies within 3 units and healing 4% of your Max Health.\n{blood_blob}s can no longer be picked up."
+      tags: "Blood Blobs Bleed Health"
+
+  Wraith:
+    Spectral Rhythm:
+      category: Offensive
+      tier: 1
+      cost: 150
+      description: "Attack hits grant 1 {mirage}, 2 with the 3rd Attack of an Attack chain."
+      tags: "Attack Mirage"
+    Dread Step:
+      category: Defensive
+      tier: 1
+      cost: 250
+      description: "Perfect Dodges apply {weak} to the attacker."
+      tags: "Perfect Dodges Weak"
+    Light Touch:
+      category: Utility
+      tier: 1
+      cost: 350
+      description: "While your Weight is below 65, Critical Chance is increased by 20%."
+      tags: "Weight Critical Chance"
+    Unburdened:
+      category: Defensive
+      tier: 1
+      cost: 400
+      description: "While your Health is above 90%, Damage is increased by 10%."
+      tags: "Health Damage"
+    Spirit Tithe:
+      category: Utility
+      tier: 2
+      cost: 500
+      description: "Every 25 Focus spent grants 2 {mirage}."
+      tags: "Focus Mirage"
+    Riposte Shade:
+      category: Defensive
+      tier: 2
+      cost: 600
+      description: "Parries grant 3 {afterimage}."
+      tags: "Parries Afterimage"
+    Ghost Tempo:
+      category: Offensive
+      tier: 2
+      cost: 700
+      description: "Every 4 Attack hits grant 1 {afterimage}."
+      tags: "Attack Afterimage"
+    Vanishing Riposte:
+      category: Defensive
+      tier: 2
+      cost: 800
+      description: "Parries deflect projectiles and grant 8 {mirage}."
+      tags: "Parries Mirage"
+    Shade Rite:
+      category: Offensive
+      tier: 3
+      cost: 800
+      description: "Spells that cost 100 or more Focus grant {afterimage} for 6 seconds."
+      tags: "Spells Focus Afterimage"
+    Spirit Veil:
+      category: Utility
+      tier: 3
+      cost: 900
+      description: "Every 50 Focus spent grants {afterimage} for 3 seconds.\nAfter being hit, Focus Gain is reduced by 25% for 5 seconds."
+      tags: "Focus Afterimage"
+    Vanishing Act:
+      category: Offensive
+      tier: 3
+      cost: 1000
+      description: "Casting a Skill or Spell grants 8 {mirage}. You can't gain {mirage} again for 8 seconds."
+      tags: "Casting Skill Spell Mirage"
+    Ghost Dance:
+      category: Defensive
+      tier: 3
+      cost: 1100
+      description: "Perfect Dodges grant 4 {mirage} and {afterimage} for 3 seconds."
+      tags: "Perfect Dodges Mirage Afterimage"
+    Smoke Image:
+      category: Augment
+      tier: 4
+      cost: 1200
+      description: "{mirage} activates only at 8 stacks. Blinks can be followed by a free Blink within 2 seconds."
+      tags: "Mirage Blinks Blink"
+    Echoing Steps:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Blinks grant {afterimage} for 3 seconds."
+      tags: "Blinks Afterimage"
+    Phantom Guard:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "With 4 or more {mirage}, being hit spends all stacks and Blinks you behind the attacker, and that hit has Damage reduced by 20%."
+      tags: "Mirage Blinks Damage"
+    Ember Wake:
+      category: Augment
+      tier: 4
+      cost: 1500
+      description: "Blinks create a fire burst at the starting point that deals 100% Fire damage to enemies within 3 units."
+      tags: "Blinks Fire"
