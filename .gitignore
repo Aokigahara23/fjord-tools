@@ -4,3 +4,11 @@ dist/
 *.local
 
 /traits.json
+
+/fjord-game-data-*.tar
+
+__pycache__/
+/.venv/
+
+/.local-data/
+/src/shared/.import-*/

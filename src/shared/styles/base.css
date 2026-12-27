@@ -27,3 +27,23 @@ button, select {
 a {
   color: var(--gold);
 }
+
+:root {
+  color-scheme: dark;
+  accent-color: var(--gold);
+  scrollbar-color: var(--border) var(--background);
+}
+
+::selection {
+  color: var(--on-gold);
+  background: var(--gold);
+}
+
+input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+a:hover, summary:hover {
+  color: var(--hover);
+}

@@ -1,0 +1,47 @@
+.planner {
+  .planner-panel {
+    border: 1px solid var(--line);
+    background: var(--panel);
+    border-radius: 12px;
+    padding: 20px;
+  }
+
+  [data-type="Offensive"] {
+    --accent: var(--offensive);
+  }
+
+  [data-type="Defensive"] {
+    --accent: var(--defensive);
+  }
+
+  [data-type="Utility"] {
+    --accent: var(--utility);
+  }
+
+  [data-type="Ascension"] {
+    --accent: var(--ascension);
+  }
+
+  .planner-category {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .planner-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  h2 { font: 24px var(--font-heading); color: var(--text); margin: 0; }
+
+  @media (max-width: 850px) {
+    .planner-panel { padding: 14px; }
+  }
+}

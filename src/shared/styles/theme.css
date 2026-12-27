@@ -1,4 +1,17 @@
 :root {
+  /* PC 185812, resources.assets — Default Style Sheet */
+  --wicked-trait: #8FC7FF;
+  --wicked-stat: #FFFFFF;
+  --wicked-action: #F2E6BD;
+  --wicked-damage: #D5BA88;
+  --wicked-loss: #F15E4B;
+  --wicked-fire: #F09000;
+  --wicked-ice: #80C0F0;
+  --wicked-lightning: #D0C000;
+  --wicked-plague: #9060F0;
+  --wicked-bleed: #F07070;
+  --wicked-physical: #E0E0E0;
+
   --background: #101619;
   --glow: #1b2c2d;
   --text: #eee9dc;
@@ -10,17 +23,15 @@
   --inset: #11191c;
   --control: #101719;
   --border: #405052;
-  --fire: #E79631;
-  --ice: #73E4FF;
-  --lightning: #E6DC4E;
-  --plague: #7862F5;
-  --bleed: #F06F6F;
   --offensive: #ed9984;
   --defensive: #93bde6;
   --utility: #88d0ac;
   --ascension: #d2c7ac;
   --on-gold: #151a1b;
   --hover: white;
+  --shadow: #0006;
+  --trait: var(--wicked-trait);
+  --loss: var(--wicked-loss);
   --font-heading: Georgia, serif;
   --font-body: system-ui, sans-serif;
 }
