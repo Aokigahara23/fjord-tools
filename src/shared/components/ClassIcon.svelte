@@ -1,22 +1,15 @@
-<script module lang="ts">
-  const icons = import.meta.glob<string>('../icons/classes/*.webp', {
-    eager: true, import: 'default', query: '?url',
-  })
-</script>
-
 <script lang="ts">
-  let { origin, size = 36 }: { origin: string; size?: number } = $props()
-  let slug = $derived(origin.toLowerCase().replace(/ +/g, '-'))
-  let src = $derived(icons['../icons/classes/' + slug + '.webp'])
+  let { origin, icon, size = 36 }: { origin: string; icon: string; size?: number } = $props()
 </script>
 
-{#if src}
-  <img {src} width={size} height={size} alt="" title={origin} />
-{/if}
+<i aria-hidden="true" title={origin} style:width={size + 'px'} style:height={size + 'px'}
+  style:mask-image={`url("${icon}")`}></i>
 
 <style>
-  img {
-    object-fit: contain;
+  i {
+    display: inline-block;
+    background: var(--gold);
+    mask: center / contain no-repeat;
     flex: none;
   }
 </style>
